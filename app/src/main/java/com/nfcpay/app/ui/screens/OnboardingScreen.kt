@@ -8,7 +8,6 @@ import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import TextButton
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -143,7 +142,7 @@ private fun OnboardingPageContent(page: OnboardingPage, modifier: Modifier = Mod
     }
 }
 
-// ── Page Icons ────────────────────────────────────────────────────────────────
+// ── Page Icons ──────────────────────────────────────────────────────────[...]
 
 @Composable
 private fun NfcIconAnim(modifier: Modifier = Modifier) {
